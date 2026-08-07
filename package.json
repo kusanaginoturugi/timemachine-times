@@ -1,0 +1,20 @@
+{
+  "name": "timemachine-times",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "cf": "node scripts/wrangler.mjs",
+    "dev": "npm run cf -- dev --test-scheduled",
+    "deploy": "npm run cf -- deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.mjs",
+    "llm:batch": "node --env-file-if-exists=.env.local scripts/local-llm-batch.mjs",
+    "llm:batch:remote": "node --env-file-if-exists=.env.production.local scripts/local-llm-batch.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260801.1",
+    "typescript": "^5.8.3",
+    "wrangler": "^4.30.0"
+  }
+}

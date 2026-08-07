@@ -1,0 +1,20 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "timemachine-times",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-08-07",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "timemachine-times",
+      "database_id": "9145822a-bf08-447e-8b2c-04bae1acd7db",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "ARCHIVE",
+      "bucket_name": "timemachine-times-archive"
+    }
+  ]
+}
